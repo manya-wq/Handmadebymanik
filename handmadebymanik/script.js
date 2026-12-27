@@ -1,5 +1,5 @@
 // Add your WhatsApp number with country code, no + sign or spaces.
-const whatsappNumber = "916366224775";
+const whatsappNumber = "918073482280";
 
 const products = [
   {id:1,name:"Crochet Tulip",category:"Flower stick",price:99,image:"images/tulipstick.jpg"},
