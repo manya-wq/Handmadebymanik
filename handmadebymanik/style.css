@@ -126,3 +126,19 @@ footer{background:var(--wine);color:white;text-align:center;padding:32px 15px}
     border-radius: 12px;
     border: 2px solid #E8C9CC;
 }
+@media (max-width: 600px) {
+    .product-image {
+        width: 100%;
+        height: 220px;
+        overflow: hidden;
+        background: #fff;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        display: block;
+    }
+}
